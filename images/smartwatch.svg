@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 320" width="400" height="320">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0f172a"/>
+      <stop offset="100%" stop-color="#0f766e"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="50%" cy="45%" r="50%">
+      <stop offset="0%" stop-color="#2dd4bf" stop-opacity="0.32"/>
+      <stop offset="100%" stop-color="#2dd4bf" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="400" height="320" rx="20" fill="url(#bg)"/>
+  <circle cx="200" cy="145" r="130" fill="url(#glow)"/>
+  <circle cx="340" cy="52" r="46" fill="#ffffff" fill-opacity="0.06"/>
+  <circle cx="58" cy="274" r="62" fill="#ffffff" fill-opacity="0.05"/>
+  
+      <rect x="174" y="34" width="52" height="58" rx="12" fill="#14b8a6"/>
+      <rect x="174" y="200" width="52" height="58" rx="12" fill="#14b8a6"/>
+      <rect x="148" y="82" width="104" height="126" rx="26" fill="#334155" stroke="#2dd4bf" stroke-width="4"/>
+      <rect x="158" y="92" width="84" height="106" rx="18" fill="#020617"/>
+      <text x="200" y="142" text-anchor="middle" fill="#2dd4bf" font-family="Arial,sans-serif" font-size="26" font-weight="800">10:09</text>
+      <text x="200" y="168" text-anchor="middle" fill="#94a3b8" font-family="Arial,sans-serif" font-size="12" font-weight="700">98 BPM  •  6.4K</text>
+    
+  <text x="200" y="290" text-anchor="middle" fill="#ffffff" fill-opacity="0.88" font-family="Arial,sans-serif" font-size="16" font-weight="700" letter-spacing="1.2">ULTRA SMART WATCH</text>
+</svg>

@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+
+# Update the Sitemap link below with your real live website URL after publishing:
+Sitemap: https://us509.github.io/us-store/sitemap.xml

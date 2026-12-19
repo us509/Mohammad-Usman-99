@@ -1,0 +1,196 @@
+{
+  "store_name": "US Store",
+  "whatsapp_number": "923261421100",
+  "display_phone": "0326-1421100",
+  "currency": "Rs.",
+  "delivery_fee": 250,
+  "free_delivery_over": 3000,
+  "announcement": "Flash Sale Live! Free Delivery across Pakistan on orders above Rs. 3,000 \u2022 Cash on Delivery Available",
+  "products": [
+    {
+      "id": "us-w1",
+      "name": "Chrono Luxe Gold Steel Watch",
+      "category": "Watches",
+      "price": 2450,
+      "old_price": 3500,
+      "badge": "Best Seller",
+      "rating": "4.9",
+      "image": "images/watch_gold.svg",
+      "variants": [
+        "Gold / Black Dial",
+        "Silver / Blue Dial"
+      ],
+      "description": "Stainless steel chain watch with water-resistant case, glowing hands, and luxury gift box \u2014 perfect for daily and formal wear."
+    },
+    {
+      "id": "us-w2",
+      "name": "Ultra Pro AMOLED Smart Watch",
+      "category": "Watches",
+      "price": 3299,
+      "old_price": 4800,
+      "badge": "31% OFF",
+      "rating": "4.8",
+      "image": "images/smartwatch.svg",
+      "variants": [
+        "Ocean Black Strap",
+        "Alpine Orange Strap"
+      ],
+      "description": "Bluetooth calling, WhatsApp notifications, step & heart-rate tracker, and 5-day battery life compatible with Android & iPhone."
+    },
+    {
+      "id": "us-m1",
+      "name": "AirBass Pro ANC Wireless Earbuds",
+      "category": "Mobile & Tech",
+      "price": 2199,
+      "old_price": 3200,
+      "badge": "Hot Deal",
+      "rating": "4.9",
+      "image": "images/earbuds.svg",
+      "variants": [
+        "Pearl White",
+        "Matte Black"
+      ],
+      "description": "Deep bass Bluetooth 5.3 earbuds with crystal-clear mic for calls, touch controls, and up to 24 hours total backup with charging case."
+    },
+    {
+      "id": "us-m2",
+      "name": "20,000 mAh 22.5W Fast Power Bank",
+      "category": "Mobile & Tech",
+      "price": 3450,
+      "old_price": 4500,
+      "badge": "Fast Charge",
+      "rating": "4.8",
+      "image": "images/powerbank.svg",
+      "variants": [
+        "Carbon Black",
+        "Navy Blue"
+      ],
+      "description": "Digital LED percentage display, dual USB + Type-C PD fast charging ports, safely charges smartphones 3 to 4 times."
+    },
+    {
+      "id": "us-f1",
+      "name": "Premium Winter Fleece Hoodie",
+      "category": "Fashion",
+      "price": 1850,
+      "old_price": 2600,
+      "badge": "Winter Pick",
+      "rating": "4.7",
+      "image": "images/hoodie.svg",
+      "variants": [
+        "Medium",
+        "Large",
+        "Extra Large"
+      ],
+      "description": "Soft warm 320 GSM fleece fabric with kangaroo front pocket, durable ribbed cuffs, and no-fade export quality stitching."
+    },
+    {
+      "id": "us-f2",
+      "name": "Men's Unstitched Wash & Wear Suit",
+      "category": "Fashion",
+      "price": 2699,
+      "old_price": 3600,
+      "badge": "New Arrival",
+      "rating": "4.9",
+      "image": "images/kurta.svg",
+      "variants": [
+        "Emerald Green",
+        "Jet Black",
+        "Classic White"
+      ],
+      "description": "4.25 meter breathable premium fall fabric, wrinkle-resistant, ideal for Eid, Jummah, and office wear."
+    },
+    {
+      "id": "us-s1",
+      "name": "Air Runner Lightweight Sneakers",
+      "category": "Shoes",
+      "price": 2899,
+      "old_price": 4200,
+      "badge": "Trending",
+      "rating": "4.8",
+      "image": "images/sneakers.svg",
+      "variants": [
+        "Size 40",
+        "Size 41",
+        "Size 42",
+        "Size 43",
+        "Size 44"
+      ],
+      "description": "Breathable mesh upper with soft shock-absorbing sole for all-day walking, gym, and casual street style."
+    },
+    {
+      "id": "us-s2",
+      "name": "Classic Handcrafted Leather Loafers",
+      "category": "Shoes",
+      "price": 3150,
+      "old_price": 4400,
+      "badge": "Formal",
+      "rating": "4.8",
+      "image": "images/loafers.svg",
+      "variants": [
+        "Brown - 41",
+        "Brown - 42",
+        "Black - 42",
+        "Black - 43"
+      ],
+      "description": "Soft cushioned insole with anti-slip durable sole \u2014 pairs cleanly with both shalwar kameez and formal pants."
+    },
+    {
+      "id": "us-p1",
+      "name": "Royal Oud Intense Perfume (100ml)",
+      "category": "Perfumes",
+      "price": 1950,
+      "old_price": 2900,
+      "badge": "Long Lasting",
+      "rating": "4.9",
+      "image": "images/perfume_oud.svg",
+      "variants": [
+        "100ml Bottle",
+        "50ml Travel Pack"
+      ],
+      "description": "Rich woody Arabian Oud blended with warm amber and spice. 10 to 12 hours lasting projection on clothes."
+    },
+    {
+      "id": "us-p2",
+      "name": "Ocean Mist Fresh EDP Spray (100ml)",
+      "category": "Perfumes",
+      "price": 1650,
+      "old_price": 2400,
+      "badge": "Daily Fresh",
+      "rating": "4.7",
+      "image": "images/perfume_fresh.svg",
+      "variants": [
+        "100ml Eau de Parfum"
+      ],
+      "description": "Crisp citrus and cool marine fragrance designed for hot weather, office meetings, and everyday freshness."
+    },
+    {
+      "id": "us-g1",
+      "name": "Anti-Theft USB Laptop Backpack",
+      "category": "Mobile & Tech",
+      "price": 2350,
+      "old_price": 3300,
+      "badge": "Waterproof",
+      "rating": "4.8",
+      "image": "images/backpack.svg",
+      "variants": [
+        "Midnight Blue",
+        "Charcoal Grey"
+      ],
+      "description": "Fits up to 15.6-inch laptop with padded sleeve, external USB charging port, and water-repellent oxford fabric."
+    },
+    {
+      "id": "us-g2",
+      "name": "10-Inch Studio LED Ring Light + Tripod",
+      "category": "Mobile & Tech",
+      "price": 1750,
+      "old_price": 2500,
+      "badge": "Creator Pick",
+      "rating": "4.9",
+      "image": "images/ringlight.svg",
+      "variants": [
+        "10-Inch + 7ft Stand"
+      ],
+      "description": "3 color temperatures (Warm, Soft, Cool White) with 10 brightness levels and flexible mobile holder for TikTok & YouTube videos."
+    }
+  ]
+}

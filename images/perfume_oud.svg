@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 320" width="400" height="320">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#4c0519"/>
+      <stop offset="100%" stop-color="#881337"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="50%" cy="45%" r="50%">
+      <stop offset="0%" stop-color="#fb7185" stop-opacity="0.32"/>
+      <stop offset="100%" stop-color="#fb7185" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="400" height="320" rx="20" fill="url(#bg)"/>
+  <circle cx="200" cy="145" r="130" fill="url(#glow)"/>
+  <circle cx="340" cy="52" r="46" fill="#ffffff" fill-opacity="0.06"/>
+  <circle cx="58" cy="274" r="62" fill="#ffffff" fill-opacity="0.05"/>
+  
+      <rect x="176" y="54" width="48" height="30" rx="6" fill="#fbbf24"/>
+      <rect x="188" y="84" width="24" height="16" fill="#d97706"/>
+      <rect x="142" y="100" width="116" height="142" rx="18" fill="#1e1b4b" stroke="#fbbf24" stroke-width="4"/>
+      <rect x="158" y="136" width="84" height="62" rx="8" fill="#fbbf24"/>
+      <text x="200" y="164" text-anchor="middle" fill="#1e1b4b" font-family="Arial,sans-serif" font-size="14" font-weight="800">ROYAL</text>
+      <text x="200" y="184" text-anchor="middle" fill="#1e1b4b" font-family="Arial,sans-serif" font-size="16" font-weight="800">OUD</text>
+    
+  <text x="200" y="290" text-anchor="middle" fill="#ffffff" fill-opacity="0.88" font-family="Arial,sans-serif" font-size="16" font-weight="700" letter-spacing="1.2">ROYAL OUD 100ML</text>
+</svg>

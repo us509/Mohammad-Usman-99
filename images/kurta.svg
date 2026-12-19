@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 320" width="400" height="320">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#064e3b"/>
+      <stop offset="100%" stop-color="#065f46"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="50%" cy="45%" r="50%">
+      <stop offset="0%" stop-color="#34d399" stop-opacity="0.32"/>
+      <stop offset="100%" stop-color="#34d399" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="400" height="320" rx="20" fill="url(#bg)"/>
+  <circle cx="200" cy="145" r="130" fill="url(#glow)"/>
+  <circle cx="340" cy="52" r="46" fill="#ffffff" fill-opacity="0.06"/>
+  <circle cx="58" cy="274" r="62" fill="#ffffff" fill-opacity="0.05"/>
+  
+      <path d="M154 78 L118 110 L134 218 L158 214 L158 148 L158 242 L242 242 L242 148 L242 214 L266 218 L282 110 L246 78 L220 72 C210 88 190 88 180 72 Z" fill="#ecfdf5"/>
+      <rect x="195" y="84" width="10" height="66" rx="4" fill="#10b981"/>
+      <circle cx="200" cy="100" r="2.5" fill="#ffffff"/>
+      <circle cx="200" cy="116" r="2.5" fill="#ffffff"/>
+      <circle cx="200" cy="132" r="2.5" fill="#ffffff"/>
+    
+  <text x="200" y="290" text-anchor="middle" fill="#ffffff" fill-opacity="0.88" font-family="Arial,sans-serif" font-size="16" font-weight="700" letter-spacing="1.2">PREMIUM COTTON SUIT</text>
+</svg>
